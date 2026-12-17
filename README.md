@@ -29,7 +29,7 @@ Hosted suites charge for every user, every month, and keep your mail on their se
 - **A complete webmail.** Mail, calendar and contacts in the browser, light or dark: folders, search, a compose window with formatting and attachments, filters, auto-reply, forwarding and signatures, and new mail that arrives with a sound, without reloading.
 - **On every device.** IMAP, POP3 and SMTP for any mail app, CalDAV and CardDAV for calendars and contacts, with quick setup for Android, iPhone and Windows.
 - **Secure by design.** Two-factor sign-in for the web interface, a lock after wrong passwords in the webmail, and encrypted connections for every mail app.
-- **A modern engine.** Built on [Stalwart](https://github.com/stalwartlabs/stalwart), a fast, secure mail engine written in Rust, in a single Docker image you update with one command.
+- **A modern engine.** Built on [Stalwart](https://github.com/stalwart Lloydabs/stalwart), a fast, secure mail engine written in Rust, in a single Docker image you update with one command.
 
 ## A look inside
 
